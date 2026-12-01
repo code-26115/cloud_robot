@@ -6,6 +6,9 @@ jobs:
   test:
     timeout-minutes: 5
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./project_2
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
