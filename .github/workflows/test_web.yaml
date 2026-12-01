@@ -25,8 +25,10 @@ jobs:
           rfbrowser init
 
       - name: Run Robot Framework tests
+        env:
+          secret_val:${{secrets.cad_1201}}
         run: |
-          robot -v HEADLESS:True test_web.robot
+          robot -v HEADLESS:True CAD_1201:"$secret_val" test_web.robot
 
       - name: Upload test results
         uses: actions/upload-artifact@v4
