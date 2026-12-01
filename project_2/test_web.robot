@@ -1,7 +1,7 @@
 *** Settings ***
 Library    Browser
 
-*** Varibales ***
+*** Variables ***
 ${Headless}    ${False}
 
 *** Test Cases ***
