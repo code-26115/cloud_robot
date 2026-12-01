@@ -1,6 +1,2 @@
-###
-robotframework==7.1
-robotframework-seleniumlibrary
-robotframework-appiumlibrary
-robotframework-pabot
-requests
+robotframework
+robotframework-browser
