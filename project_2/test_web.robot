@@ -14,3 +14,4 @@ ${Headless}    ${False}
 
     New page    https://example.com
     Get Title    ==    Example Domain
+    Input Text    id:username    %{CAD_1201}
