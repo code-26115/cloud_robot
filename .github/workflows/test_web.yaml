@@ -33,4 +33,4 @@ jobs:
         if: ${{ !cancelled() }}
         with:
           name: test-results
-          path: ./project_2/output/log.html
+          path: ./project_2/log.html
