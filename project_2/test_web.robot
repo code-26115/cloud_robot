@@ -14,4 +14,4 @@ ${Headless}    ${False}
     New page    https://practicetestautomation.com/practice-test-login/  #多加
     # New page    https://example.com
     # Get Title    ==    Example Domain
-    Fill Text   id:username    %{CAD_1201}  #多加
+    Fill Text    id:username    %{CAD_1201}  #多加
