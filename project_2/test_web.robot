@@ -11,7 +11,8 @@ ${Headless}    ${False}
     ${device} =    get device    iPhone 15
 
     New context    &{device}
-    New page    https://practicetestautomation.com/practice-test-login/  #多加
+    
     # New page    https://example.com
+      New page    https://practicetestautomation.com/practice-test-login/  #多加
     # Get Title    ==    Example Domain
-    Fill Text    id=username    %{CAD_1201}  #多加
+    Fill Secret    id=username    %{CAD_1201}  #多加
