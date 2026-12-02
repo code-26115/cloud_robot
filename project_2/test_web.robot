@@ -13,6 +13,6 @@ ${Headless}    ${False}
     New context    &{device}
     
     # New page    https://example.com
-      New page    https://practicetestautomation.com/practice-test-login/  #多加
+    New page    https://practicetestautomation.com/practice-test-login/  #多加
     # Get Title    ==    Example Domain
     Fill Secret    id=username    %{CAD_1201}  #多加
