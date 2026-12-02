@@ -25,8 +25,6 @@ jobs:
           rfbrowser init
 
       - name: Run Robot Framework tests
-        env:  # 多加
-          CAD_1201: ${{secrets.cad_1201}} # 多加
         run: |
           robot -v HEADLESS:True test_web.robot
           
