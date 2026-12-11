@@ -1,4 +1,4 @@
-name: test_web.yaml
+name: test.yaml
 
 on:
   workflow_dispatch:
