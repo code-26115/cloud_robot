@@ -1,4 +1,4 @@
-name: test.yaml
+name: self-hosted runners.yaml
 
 on:
   workflow_dispatch:
