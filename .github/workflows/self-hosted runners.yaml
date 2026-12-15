@@ -17,4 +17,11 @@ jobs:
         env:                         # 多加
           RUNNER_TRACKING_ID: ""  # 多加
         run: |
+          python --version # 多加
+          node --version # 多加
           robot -v HEADLESS:True test_web.robot
+          
+      - name: Print Playwright Log on Failure # 多加
+        if: failure() # 多加
+        run: | # 多加
+          if (Test-Path playwright-log.txt) { Get-Content playwright-log.txt -Tail 30 } else { Write-Host "找不到 playwright-log.txt" } # 多加
