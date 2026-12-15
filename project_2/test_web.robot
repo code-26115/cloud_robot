@@ -1,5 +1,6 @@
 *** Settings ***
 Library    Browser
+Suite Teardown    Close Browser    ALL  # 多加
 
 *** Variables ***
 ${Headless}    ${False}
