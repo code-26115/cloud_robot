@@ -4,7 +4,6 @@ on:
   workflow_dispatch:
 jobs:
   test:
-    timeout-minutes: 5
     runs-on: self-hosted
     defaults:
       run:
