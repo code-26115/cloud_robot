@@ -8,20 +8,8 @@ jobs:
     runs-on: self-hosted
     defaults:
       run:
-        working-directory: ./project_2
+        working-directory: ./project_1
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-            
-      - name: Run Robot Framework tests
-        env:                         # 多加
-          RUNNER_TRACKING_ID: ""  # 多加
+      - name: 執行 Robot Framework 測試
         run: |
-          python --version # 多加
-          node --version # 多加
-          robot -v HEADLESS:True test_web.robot
-          
-      - name: Print Playwright Log on Failure # 多加
-        if: failure() # 多加
-        run: | # 多加
-          if (Test-Path playwright-log.txt) { Get-Content playwright-log.txt -Tail 30 } else { Write-Host "找不到 playwright-log.txt" } # 多加
+          robot -d output robot_test.robot
