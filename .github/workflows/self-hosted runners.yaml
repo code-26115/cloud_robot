@@ -12,3 +12,10 @@ jobs:
       - name: 執行 Robot Framework 測試
         run: |
           robot -d output robot_test.robot
+          
+      - name: 備份測試結果
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: robot-results
+          path: ./project_1/output/
